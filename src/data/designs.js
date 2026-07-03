@@ -8,7 +8,7 @@ const designs = [
   {
     id: 2,
     title: "Inception Poster",
-    image: "/designs/design2.jpeg",
+    image: "/designs/design2.jpg",
   },
 
   {
