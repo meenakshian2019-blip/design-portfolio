@@ -7,32 +7,44 @@ const designs = [
 
   {
     id: 2,
-    title: "A Space Odyssey: Movie Screening Poster",
+    title: "Inception Poster",
     image: "/designs/design2.jpeg",
   },
 
   {
     id: 3,
-    title: "Sample Photography Poster",
+    title: "Sample Code Digest Logo",
     image: "/designs/design3.jpeg",
   },
 
   {
     id: 4,
-    title: "Sample CGPU Logo",
+    title: "A Space Odyssey: Movie Screening Poster",
     image: "/designs/design4.jpeg",
   },
 
   {
     id: 5,
-    title: "Media Team Recruitment Poster",
+    title: "Sample Photography Poster",
     image: "/designs/design5.jpeg",
   },
 
   {
     id: 6,
-    title: "PowerUp Hackathon Poster",
+    title: "Sample CGPU Logo",
     image: "/designs/design6.jpeg",
+  },
+
+  {
+    id: 7,
+    title: "Media Team Recruitment Poster",
+    image: "/designs/design7.jpeg",
+  },
+
+  {
+    id: 8,
+    title: "PowerUp Hackathon Poster",
+    image: "/designs/design8.jpeg",
   },
 ];
 
