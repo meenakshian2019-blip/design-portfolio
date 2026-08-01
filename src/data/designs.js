@@ -46,6 +46,18 @@ const designs = [
     title: "PowerUp Hackathon Poster",
     image: "/designs/design8.jpeg",
   },
+
+  {
+    id: 9,
+    title: "Momentum award template",
+    image: "/designs/design9.jpg",
+  },
+
+  {
+    id: 10,
+    title: "Competition Poster",
+    image: "/designs/design10.jpg",
+  },
 ];
 
 export default designs;
